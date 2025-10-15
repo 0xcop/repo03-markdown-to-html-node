@@ -1,0 +1,11 @@
+{
+  "name": "markdown-to-html-node",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "marked": "^12.0.0"
+  }
+}
